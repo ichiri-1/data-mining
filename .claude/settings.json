@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(MPLBACKEND=Agg timeout 300 uv run python scripts/iris-clustering.py)",
+      "Bash(MPLBACKEND=Agg timeout 400 uv run python scripts/kmeanspp_comparison.py)"
+    ]
+  }
+}
